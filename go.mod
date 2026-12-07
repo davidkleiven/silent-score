@@ -5,7 +5,7 @@ go 1.24.2
 require (
 	github.com/charmbracelet/bubbles v1.0.0
 	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/ucarion/c14n v0.1.0
 	golang.org/x/exp v0.0.0-20231006140011-7918f672742d
 	gorm.io/driver/sqlite v1.6.0
